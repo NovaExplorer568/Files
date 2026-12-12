@@ -1,1 +1,1 @@
-This is my project. My project is interesting! My project asks What is your name? What your favourite planet? How old are you? My project written on C#
+This is my project. My project is interesting! My project asks What is your name?, What your favourite planet?, How old are you?, My project written on C#. My project does not collect any data about you or your computer. My project does not send the data you enter to any third parties.
